@@ -456,6 +456,12 @@ public class TrivySummary {
 			{
 				dateOfScan = scan.getCreatedAt().toLocalDate();
 			}
+			else
+			{
+				// Imperfect solution but assume that the file date represents the date of the scan. This is a reasonable assumption for most cases, but not all.
+				// The proper fix is to use a later version of Trivy that includes the scan date in the output JSON, so the code will pick this up above.
+				scan.setCreatedAt(dateOfScan.atStartOfDay().atZone(ZoneId.systemDefault()));
+			}
 
 			history.addScan(dateOfScan, scan);
 		}

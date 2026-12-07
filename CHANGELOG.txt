@@ -1,6 +1,13 @@
 This Release
 ------------
 
+Release 3.8.7
+
+* Workaround for users of Trivy < 0.48.0 that doesn't use the CreatedAt date.
+
+Older Releases in this major version
+------------------------------------
+
 Release 3.8.6
 
 * Upgraded Spring Boot to 4.2.0
@@ -11,9 +18,6 @@ Release 3.8.6
 * Upgraded Apache Commons-lang3 to 3.22.0
 * Upgraded Thymeleaf to 3.1.7.RELEASE
 * Now uses Ben Manes' excellent Gradle versions plugin to accelerate identification of outdated dependencies
-
-Older Releases in this major version
-------------------------------------
 
 Release 3.8.5
 
