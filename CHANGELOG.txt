@@ -4,12 +4,12 @@ This Release
 Release 3.8.6
 
 * Upgraded Spring Boot to 4.2.0
-* Upgraded Gradle to 9.8.2
+* Upgraded Gradle to 9.9.3
 * Upgraded Batik to 1.20
-* Upgraded openhtmltopdf to 1.1.108
+* Upgraded openhtmltopdf to 1.2.4
 * Upgraded JSoup to 1.24.1
-* Upgraded Apache Commons-lang3 to 3.21.0
-* Upgraded Thymeleaf to 3.1.6.RELEASE
+* Upgraded Apache Commons-lang3 to 3.22.0
+* Upgraded Thymeleaf to 3.1.7.RELEASE
 * Now uses Ben Manes' excellent Gradle versions plugin to accelerate identification of outdated dependencies
 
 Older Releases in this major version

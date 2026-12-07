@@ -2,7 +2,7 @@ plugins {
 	id 'java'
 	id 'application'
 	id 'jvm-test-suite'
-	id 'org.springframework.boot' version '4.2.0-RC2' 
+	id 'org.springframework.boot' version '4.2.0' 
 	id 'io.spring.dependency-management' version '1.1.7'
 	id 'io.github.ben-manes.versions' version '0.67.0'
 	id 'maven-publish'
@@ -10,7 +10,7 @@ plugins {
 }
 
 //ext['assertj.version'] = '3.27.7'
-ext['jackson-bom.version'] = '3.1.8' 
+//ext['jackson-bom.version'] = '3.1.8' 
 //ext['lombok.version'] = '1.18.48'
 //ext['httpcore5.version'] = '5.4.3'
 //ext['httpclient5.version'] = '5.6.3'
@@ -82,11 +82,11 @@ dependencies {
 		
 	implementation 'tools.jackson.core:jackson-core'
 	implementation 'tools.jackson.core:jackson-databind'
-	implementation 'org.thymeleaf:thymeleaf:3.1.6.RELEASE'
-	implementation 'io.github.openhtmltopdf:openhtmltopdf-core:1.1.110'
-	implementation 'io.github.openhtmltopdf:openhtmltopdf-pdfbox:1.1.110'
-	implementation 'io.github.openhtmltopdf:openhtmltopdf-slf4j:1.1.110'
-	implementation ('io.github.openhtmltopdf:openhtmltopdf-svg-support:1.1.110') {
+	implementation 'org.thymeleaf:thymeleaf:3.1.7.RELEASE'
+	implementation 'io.github.openhtmltopdf:openhtmltopdf-core:1.2.4'
+	implementation 'io.github.openhtmltopdf:openhtmltopdf-pdfbox:1.2.4'
+	implementation 'io.github.openhtmltopdf:openhtmltopdf-slf4j:1.2.4'
+	implementation ('io.github.openhtmltopdf:openhtmltopdf-svg-support:1.2.4') {
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-transcoder'
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-codec'
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-ext'
@@ -100,7 +100,7 @@ dependencies {
 	implementation 'org.apache.xmlgraphics:batik-transcoder:1.20'
 	implementation 'org.apache.xmlgraphics:batik-ext:1.20'
 
-	implementation 'org.apache.commons:commons-lang3:3.21.0'
+	implementation 'org.apache.commons:commons-lang3:3.22.0'
 
 	compileOnly 'org.projectlombok:lombok'
 	annotationProcessor 'org.projectlombok:lombok'
