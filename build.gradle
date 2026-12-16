@@ -85,7 +85,7 @@ dependencies {
 	implementation 'org.thymeleaf:thymeleaf:3.1.7.RELEASE'
 	implementation 'io.github.openhtmltopdf:openhtmltopdf-core:1.2.4'
 	implementation 'io.github.openhtmltopdf:openhtmltopdf-pdfbox:1.2.4'
-	implementation 'io.github.openhtmltopdf:openhtmltopdf-slf4j:1.2.4'
+	implementation 'io.github.openhtmltopdf:openhtmltopdf-slf4j:1.2.5'
 	implementation ('io.github.openhtmltopdf:openhtmltopdf-svg-support:1.2.4') {
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-transcoder'
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-codec'
