@@ -2,7 +2,7 @@ plugins {
 	id 'java'
 	id 'application'
 	id 'jvm-test-suite'
-	id 'org.springframework.boot' version '4.2.0' 
+	id 'org.springframework.boot' version '4.2.1' 
 	id 'io.spring.dependency-management' version '1.1.7'
 	id 'io.github.ben-manes.versions' version '0.67.0'
 	id 'maven-publish'
@@ -83,10 +83,10 @@ dependencies {
 	implementation 'tools.jackson.core:jackson-core'
 	implementation 'tools.jackson.core:jackson-databind'
 	implementation 'org.thymeleaf:thymeleaf:3.1.7.RELEASE'
-	implementation 'io.github.openhtmltopdf:openhtmltopdf-core:1.2.4'
-	implementation 'io.github.openhtmltopdf:openhtmltopdf-pdfbox:1.2.4'
-	implementation 'io.github.openhtmltopdf:openhtmltopdf-slf4j:1.2.4'
-	implementation ('io.github.openhtmltopdf:openhtmltopdf-svg-support:1.2.4') {
+	implementation 'io.github.openhtmltopdf:openhtmltopdf-core:1.2.9'
+	implementation 'io.github.openhtmltopdf:openhtmltopdf-pdfbox:1.2.9'
+	implementation 'io.github.openhtmltopdf:openhtmltopdf-slf4j:1.2.9'
+	implementation ('io.github.openhtmltopdf:openhtmltopdf-svg-support:1.2.9') {
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-transcoder'
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-codec'
 		exclude group: 'org.apache.xmlgraphics', module: 'batik-ext'

@@ -1,12 +1,18 @@
 This Release
 ------------
 
-Release 3.8.7
+Release 3.8.8
 
-* Workaround for users of Trivy < 0.48.0 that doesn't use the CreatedAt date.
+* Upgraded Spring Boot to 4.2.1
+* Upgraded Gradle to 9.9.4
+* Upgraded openhtmltopdf to 1.2.9
 
 Older Releases in this major version
 ------------------------------------
+
+Release 3.8.7
+
+* Workaround for users of Trivy < 0.48.0 that doesn't use the CreatedAt date.
 
 Release 3.8.6
 
